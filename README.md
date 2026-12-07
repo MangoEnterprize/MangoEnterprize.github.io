@@ -84,8 +84,4 @@ This project is not explicitly licensed. Please refer to the repository for any 
 
 -   **Author:** MangoEnterprize
 
-## Contact
-
-Your Name - projectlink - email@example.com
-
 Project Link: [https://github.com/MangoEnterprize/MangoEnterprize.github.io](https://github.com/MangoEnterprize/MangoEnterprize.github.io)
